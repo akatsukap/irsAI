@@ -1,0 +1,13 @@
+project: image-research-starter
+dataset: cifar10
+data_dir: ./data
+seed: 42
+
+train:
+  epochs: 2
+  batch_size: 128
+  lr: 0.001
+  num_workers: 2
+
+model:
+  name: simple_cnn
